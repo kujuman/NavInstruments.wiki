@@ -16,5 +16,5 @@ Variables:
 * SELECTEDRUNWAYLAT elected runway latitude (in decimal degrees)
 * SELECTEDRUNWAYLON selected runway longitude (in decimal degrees)
 
-(see further documentation @ https://github.com/Mihara/RasterPropMonitor/wiki/Variable-handlers )
+(see further documentation @ https://github.com/Mihara/RasterPropMonitor/wiki/Variable-handlers)
 
