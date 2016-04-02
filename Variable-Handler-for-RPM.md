@@ -1,6 +1,9 @@
 Module Name: ModuleNavUtilsInfo
+
 Method: NavInfo
-Variables: 
+
+Variables:
+ 
 *SELECTEDGLIDESLOPE glideslope in degrees 
 *BEARING runway bearing 
 *DME meters distance to the runway (glideslope, not localizer) 
