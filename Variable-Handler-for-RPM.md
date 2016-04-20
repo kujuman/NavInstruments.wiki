@@ -13,6 +13,7 @@ Variables:
 * RUNWAYHEADING compass heading of runway in degrees
 * SELECTEDRUNWAYALT selected runway altitude (meters)
 * SELECTEDRUNWAYIDENT selected runway name (the long name)
+* SELECTEDRUNWAYSHORTID selected runway name (the short one)
 * SELECTEDRUNWAYLAT elected runway latitude (in decimal degrees)
 * SELECTEDRUNWAYLON selected runway longitude (in decimal degrees)
 
